@@ -121,7 +121,7 @@
   {
    "type": "tuic",
    "tag": "00008 proxy",
-   "server": "de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com",
+   "server": "104.105.139.38",
    "server_port": 443,
    "uuid": "cd1b0ae0-4010-11ee-953a-f23c9164ca5d",
    "password": "cd1b0ae0-4010-11ee-953a-f23c9164ca5d",
@@ -146,7 +146,7 @@
    "udp_relay_mode": "native",
    "tls": {
     "enabled": true,
-    "server_name": "de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com_tag=M002-260618",
+    "server_name": "de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com",
     "alpn": [
      "h3"
     ]
@@ -155,7 +155,7 @@
   {
    "type": "tuic",
    "tag": "00010 proxy",
-   "server": "104.105.139.38",
+   "server": "de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com",
    "server_port": 443,
    "uuid": "cd1b0ae0-4010-11ee-953a-f23c9164ca5d",
    "password": "cd1b0ae0-4010-11ee-953a-f23c9164ca5d",
@@ -163,7 +163,24 @@
    "udp_relay_mode": "native",
    "tls": {
     "enabled": true,
-    "server_name": "de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com",
+    "server_name": "de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com_tag=M002-260618",
+    "alpn": [
+     "h3"
+    ]
+   }
+  },
+  {
+   "type": "tuic",
+   "tag": "00011 proxy",
+   "server": "104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net",
+   "server_port": 443,
+   "uuid": "2c01eae6-0b6a-11ee-a058-f23c91369f2d",
+   "password": "2c01eae6-0b6a-11ee-a058-f23c91369f2d",
+   "congestion_control": "bbr",
+   "udp_relay_mode": "native",
+   "tls": {
+    "enabled": true,
+    "server_name": "104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net",
     "alpn": [
      "h3"
     ]
