@@ -95,9 +95,7 @@
     "00088 proxy",
     "00089 proxy",
     "00090 proxy",
-    "00091 proxy",
-    "00092 proxy",
-    "00093 proxy"
+    "00091 proxy"
    ],
    "default": "Автовыбор · YouTube",
    "interrupt_exist_connections": true
@@ -196,9 +194,7 @@
     "00088 proxy",
     "00089 proxy",
     "00090 proxy",
-    "00091 proxy",
-    "00092 proxy",
-    "00093 proxy"
+    "00091 proxy"
    ],
    "url": "https://www.youtube.com/generate_204",
    "interval": "3m",
@@ -208,95 +204,87 @@
   {
    "type": "vless",
    "tag": "00001 proxy",
-   "server": "www.visa.com.hk",
-   "server_port": 443,
-   "uuid": "fbef0181-7398-41da-9862-98344df04ad4",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "jp-osa.862400.xyz",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "random"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/announcement",
-    "headers": {
-     "Host": "jp-osa.862400.xyz"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00002 proxy",
-   "server": "dashboard.greenstore.top",
-   "server_port": 5389,
-   "uuid": "cd38ed1a-84a1-466b-9c39-0b6366b29b00",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
+   "server": "104.194.132.107",
+   "server_port": 35546,
+   "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f",
    "packet_encoding": "xudp"
   },
   {
    "type": "vless",
-   "tag": "00003 proxy",
-   "server": "94.183.234.245",
+   "tag": "00002 proxy",
+   "server": "48.102.48.94",
    "server_port": 443,
-   "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
+   "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
    "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.bing.com",
+    "server_name": "ch.primarymaster.online",
     "utls": {
      "enabled": true,
-     "fingerprint": "qq"
+     "fingerprint": "chrome"
     },
     "reality": {
      "enabled": true,
-     "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
-     "short_id": "7f1e29593aa94ad1"
+     "public_key": "rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY",
+     "short_id": "8b8dd8a1c0c468d3"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00003 proxy",
+   "server": "gery.dimoby.ir",
+   "server_port": 80,
+   "uuid": "3b91c6b2-d867-43ff-be4b-5d0fea797110",
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/WEbSOCKLET",
+    "headers": {
+     "Host": "gery.dimoby.ir"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00004 proxy",
-   "server": "wallweb1.shipzo.tech",
+   "server": "179.254.166.7",
    "server_port": 443,
-   "uuid": "4735a740-a86d-428d-aeee-95e2e14c238d",
+   "uuid": "a5ab68e6-705d-4df6-af68-a6968d11f0bb",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "wallweb1.shipzo.tech",
+    "server_name": "slotsecondary.cleanfoodshop.org",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     }
    },
    "transport": {
-    "type": "ws",
-    "path": "/vless",
-    "headers": {
-     "Host": "wallweb1.shipzo.tech"
-    }
+    "type": "grpc",
+    "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
    }
   },
   {
    "type": "vless",
    "tag": "00005 proxy",
-   "server": "199.102.217.41",
+   "server": "196.196.149.18",
    "server_port": 443,
-   "uuid": "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6",
+   "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.microsoft.com",
+    "server_name": "4935e4t.de25.h1clayd.click",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw",
+     "short_id": "6976d670818644cc"
     }
    }
   },
@@ -357,30 +345,8 @@
    }
   },
   {
-   "type": "vless",
-   "tag": "00009 proxy",
-   "server": "217.60.57.76",
-   "server_port": 8443,
-   "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "glyphs.larchstatic.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM",
-     "short_id": "c41e35299956dfb4"
-    }
-   }
-  },
-  {
    "type": "shadowsocks",
-   "tag": "00010 proxy",
+   "tag": "00009 proxy",
    "server": "47.254.149.216",
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
@@ -388,7 +354,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00011 proxy",
+   "tag": "00010 proxy",
    "server": "47.245.40.193",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -396,15 +362,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00012 proxy",
-   "server": "47.254.128.109",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00013 proxy",
+   "tag": "00011 proxy",
    "server": "211.233.33.228",
    "server_port": 8388,
    "method": "aes-256-gcm",
@@ -412,7 +370,30 @@
   },
   {
    "type": "vless",
-   "tag": "00014 proxy",
+   "tag": "00012 proxy",
+   "server": "pub.plumstatic.com",
+   "server_port": 443,
+   "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "pub.plumstatic.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws",
+    "headers": {
+     "Host": "pub.plumstatic.com"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00013 proxy",
    "server": "185.125.50.21",
    "server_port": 2053,
    "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
@@ -429,11 +410,19 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00015 proxy",
-   "server": "47.254.143.169",
+   "tag": "00014 proxy",
+   "server": "47.254.170.95",
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00015 proxy",
+   "server": "213.176.92.148",
+   "server_port": 40647,
+   "method": "aes-256-gcm",
+   "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
   },
   {
    "type": "vless",
@@ -540,8 +529,54 @@
    "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
   },
   {
-   "type": "shadowsocks",
+   "type": "vmess",
    "tag": "00029 proxy",
+   "server": "38.64.138.187",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com"
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "00030 proxy",
+   "server": "38.128.66.249",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com"
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "00031 proxy",
+   "server": "188.166.81.135",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "xmfhlpy.com",
+    "insecure": false
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00032 proxy",
    "server": "23.166.88.127",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -549,7 +584,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00030 proxy",
+   "tag": "00033 proxy",
    "server": "23.162.152.22",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -557,7 +592,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00031 proxy",
+   "tag": "00034 proxy",
    "server": "198.244.201.129",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -565,7 +600,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00032 proxy",
+   "tag": "00035 proxy",
    "server": "198.244.202.215",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -573,7 +608,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00033 proxy",
+   "tag": "00036 proxy",
    "server": "23.150.152.38",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -581,7 +616,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00034 proxy",
+   "tag": "00037 proxy",
    "server": "138.199.55.243",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -589,7 +624,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00035 proxy",
+   "tag": "00038 proxy",
    "server": "149.88.106.74",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -597,7 +632,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00036 proxy",
+   "tag": "00039 proxy",
    "server": "137.184.89.151",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -605,7 +640,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00037 proxy",
+   "tag": "00040 proxy",
    "server": "38.109.228.110",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -613,7 +648,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00038 proxy",
+   "tag": "00041 proxy",
    "server": "186.190.215.251",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -621,7 +656,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00039 proxy",
+   "tag": "00042 proxy",
    "server": "149.88.107.74",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -629,7 +664,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00040 proxy",
+   "tag": "00043 proxy",
    "server": "142.202.51.22",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -637,7 +672,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00041 proxy",
+   "tag": "00044 proxy",
    "server": "38.128.66.32",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -645,7 +680,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00042 proxy",
+   "tag": "00045 proxy",
    "server": "167.17.64.27",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -653,7 +688,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00043 proxy",
+   "tag": "00046 proxy",
    "server": "172.99.189.142",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -661,7 +696,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00044 proxy",
+   "tag": "00047 proxy",
    "server": "79.127.184.104",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -669,7 +704,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00045 proxy",
+   "tag": "00048 proxy",
    "server": "167.17.64.175",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -677,7 +712,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00046 proxy",
+   "tag": "00049 proxy",
    "server": "38.114.120.221",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -685,7 +720,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00047 proxy",
+   "tag": "00050 proxy",
    "server": "149.88.107.47",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -693,7 +728,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00048 proxy",
+   "tag": "00051 proxy",
    "server": "167.17.64.22",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -701,7 +736,7 @@
   },
   {
    "type": "vless",
-   "tag": "00049 proxy",
+   "tag": "00052 proxy",
    "server": "138.124.86.230",
    "server_port": 48115,
    "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
@@ -721,7 +756,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00050 proxy",
+   "tag": "00053 proxy",
    "server": "152.53.1.57",
    "server_port": 8388,
    "method": "chacha20-ietf-poly1305",
@@ -729,7 +764,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00051 proxy",
+   "tag": "00054 proxy",
    "server": "151.241.19.36",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -737,7 +772,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00052 proxy",
+   "tag": "00055 proxy",
    "server": "151.241.19.29",
    "server_port": 19999,
    "method": "aes-256-gcm",
@@ -745,15 +780,34 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00053 proxy",
-   "server": "47.254.171.1",
+   "tag": "00056 proxy",
+   "server": "138.197.89.234",
+   "server_port": 28960,
+   "method": "chacha20-ietf-poly1305",
+   "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00057 proxy",
+   "server": "89.127.4.161",
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+   "password": "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
+  },
+  {
+   "type": "vmess",
+   "tag": "00058 proxy",
+   "server": "129.154.61.196",
+   "server_port": 800,
+   "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp"
   },
   {
    "type": "vless",
-   "tag": "00054 proxy",
+   "tag": "00059 proxy",
    "server": "152.69.226.63",
    "server_port": 25555,
    "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
@@ -765,29 +819,15 @@
   },
   {
    "type": "vless",
-   "tag": "00055 proxy",
-   "server": "45.90.59.15",
-   "server_port": 443,
-   "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-     "short_id": "19253fae84102271"
-    }
-   }
+   "tag": "00060 proxy",
+   "server": "150.95.109.109",
+   "server_port": 2086,
+   "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b",
+   "packet_encoding": "xudp"
   },
   {
    "type": "vless",
-   "tag": "00056 proxy",
+   "tag": "00061 proxy",
    "server": "138.124.70.41",
    "server_port": 14430,
    "uuid": "6cc745e3-4eb9-46c8-a4a1-85dee7b87edc",
@@ -802,23 +842,15 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00057 proxy",
+   "tag": "00062 proxy",
    "server": "185.176.206.9",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "type": "shadowsocks",
-   "tag": "00058 proxy",
-   "server": "38.54.59.102",
-   "server_port": 443,
-   "method": "aes-256-gcm",
-   "password": "pKEW8JPByTVTLtM"
-  },
-  {
    "type": "vless",
-   "tag": "00059 proxy",
+   "tag": "00063 proxy",
    "server": "13.140.56.100",
    "server_port": 14430,
    "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
@@ -833,7 +865,7 @@
   },
   {
    "type": "vless",
-   "tag": "00060 proxy",
+   "tag": "00064 proxy",
    "server": "5.178.109.174",
    "server_port": 14430,
    "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
@@ -848,7 +880,7 @@
   },
   {
    "type": "vless",
-   "tag": "00061 proxy",
+   "tag": "00065 proxy",
    "server": "45.144.234.157",
    "server_port": 14430,
    "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
@@ -863,7 +895,7 @@
   },
   {
    "type": "vless",
-   "tag": "00062 proxy",
+   "tag": "00066 proxy",
    "server": "95.174.68.188",
    "server_port": 14430,
    "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
@@ -878,23 +910,65 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00063 proxy",
+   "tag": "00067 proxy",
    "server": "185.164.175.81",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
+   "type": "vmess",
+   "tag": "00068 proxy",
+   "server": "47.86.90.31",
+   "server_port": 443,
+   "uuid": "234a8041-2b4d-44a3-a8d8-523cbfd58dc4",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "bywxdhirqkjj8xaz.v.3dns.vip"
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ws-vmess",
+    "headers": {
+     "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
+    }
+   }
+  },
+  {
    "type": "shadowsocks",
-   "tag": "00064 proxy",
+   "tag": "00069 proxy",
    "server": "82.110.60.9",
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
+   "type": "vless",
+   "tag": "00070 proxy",
+   "server": "nl.alpheratzz.org",
+   "server_port": 8443,
+   "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "api-v1-6b10251e.vmagnum.win",
+    "alpn": [
+     "h2"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    }
+   }
+  },
+  {
    "type": "shadowsocks",
-   "tag": "00065 proxy",
+   "tag": "00071 proxy",
    "server": "57.129.113.16",
    "server_port": 8388,
    "method": "chacha20-ietf-poly1305",
@@ -902,80 +976,31 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00066 proxy",
+   "tag": "00072 proxy",
    "server": "82.38.31.46",
    "server_port": 8080,
    "method": "chacha20-ietf-poly1305",
    "password": "oZIoA69Q8yhcQV8ka3Pa3A"
   },
   {
-   "type": "vless",
-   "tag": "00067 proxy",
-   "server": "82.118.22.161",
-   "server_port": 443,
-   "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "safari"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-     "short_id": "fa3ea655619a3e78"
-    }
-   }
-  },
-  {
    "type": "shadowsocks",
-   "tag": "00068 proxy",
-   "server": "51.79.85.185",
-   "server_port": 8118,
+   "tag": "00073 proxy",
+   "server": "51.222.141.125",
+   "server_port": 445,
    "method": "aes-256-gcm",
-   "password": "cdBIDV42DCwnfIN"
+   "password": "zDNVedRFPQexG9v"
   },
   {
    "type": "shadowsocks",
-   "tag": "00069 proxy",
+   "tag": "00074 proxy",
    "server": "51.222.136.236",
    "server_port": 8882,
    "method": "aes-256-gcm",
    "password": "kDWvXYZoTBcGkC4"
   },
   {
-   "type": "shadowsocks",
-   "tag": "00070 proxy",
-   "server": "15.204.247.244",
-   "server_port": 443,
-   "method": "aes-256-gcm",
-   "password": "pKEW8JPByTVTLtM"
-  },
-  {
-   "type": "vmess",
-   "tag": "00071 proxy",
-   "server": "dog-hk.kunlun01dns.com",
-   "server_port": 21019,
-   "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00072 proxy",
-   "server": "15.204.246.108",
-   "server_port": 8881,
-   "method": "aes-256-gcm",
-   "password": "kDWvXYZoTBcGkC4"
-  },
-  {
    "type": "trojan",
-   "tag": "00073 proxy",
+   "tag": "00075 proxy",
    "server": "47.250.84.25",
    "server_port": 443,
    "password": "5931134d1cde66bf83a54acdfebe7ab2",
@@ -984,46 +1009,8 @@
    }
   },
   {
-   "type": "shadowsocks",
-   "tag": "00074 proxy",
-   "server": "51.222.155.113",
-   "server_port": 5601,
-   "method": "aes-256-gcm",
-   "password": "Y6R9pAtvxxzmGC"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00075 proxy",
-   "server": "84.247.155.196",
-   "server_port": 80,
-   "method": "aes-256-gcm",
-   "password": "3eOFeNssde7PYYMv"
-  },
-  {
    "type": "vless",
    "tag": "00076 proxy",
-   "server": "169.40.42.90",
-   "server_port": 443,
-   "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "yahoo.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "ios"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "short_id": "c39cc7310a"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00077 proxy",
    "server": "node-uk.connectsuite.org",
    "server_port": 8443,
    "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed",
@@ -1034,16 +1021,29 @@
    }
   },
   {
-   "type": "shadowsocks",
-   "tag": "00078 proxy",
-   "server": "51.222.12.127",
-   "server_port": 445,
-   "method": "aes-256-gcm",
-   "password": "zDNVedRFPQexG9v"
+   "type": "vmess",
+   "tag": "00077 proxy",
+   "server": "JP032006.ssgreen.org",
+   "server_port": 443,
+   "uuid": "d774e1a6-a606-4ca8-a9f5-ce311bb236e5",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/wes",
+    "headers": {
+     "Host": "JP032006.ssgreen.org"
+    }
+   }
   },
   {
    "type": "shadowsocks",
-   "tag": "00079 proxy",
+   "tag": "00078 proxy",
    "server": "82.38.31.162",
    "server_port": 443,
    "method": "chacha20-ietf-poly1305",
@@ -1051,23 +1051,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00080 proxy",
-   "server": "130.49.189.158",
-   "server_port": 43558,
-   "method": "chacha20-ietf-poly1305",
-   "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00081 proxy",
-   "server": "82.38.31.181",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00082 proxy",
+   "tag": "00079 proxy",
    "server": "108.181.121.170",
    "server_port": 443,
    "method": "chacha20-ietf-poly1305",
@@ -1075,7 +1059,15 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00083 proxy",
+   "tag": "00080 proxy",
+   "server": "198.98.53.130",
+   "server_port": 443,
+   "method": "chacha20-ietf-poly1305",
+   "password": "eDfN7SODQceIOmIAbtJJtK"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00081 proxy",
    "server": "102.37.156.224",
    "server_port": 443,
    "method": "chacha20-ietf-poly1305",
@@ -1083,7 +1075,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00084 proxy",
+   "tag": "00082 proxy",
    "server": "102.133.165.160",
    "server_port": 16233,
    "method": "chacha20-ietf-poly1305",
@@ -1091,7 +1083,7 @@
   },
   {
    "type": "vless",
-   "tag": "00085 proxy",
+   "tag": "00083 proxy",
    "server": "nl.alpheratzz.org",
    "server_port": 8443,
    "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
@@ -1111,98 +1103,53 @@
   },
   {
    "type": "vless",
-   "tag": "00086 proxy",
-   "server": "81.208.170.142",
-   "server_port": 1500,
-   "uuid": "e332f028-d343-5b44-8016-b3130f39e133",
+   "tag": "00084 proxy",
+   "server": "ov-france1.09vpn.com",
+   "server_port": 80,
+   "uuid": "25f86cb1-2140-4085-abcb-c3a0ea7a4be0",
    "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.ebay.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE",
-     "short_id": "775eb6408888248e"
-    }
-   },
    "transport": {
-    "type": "grpc",
-    "service_name": ""
+    "type": "ws",
+    "path": "/vless/",
+    "headers": {
+     "Host": "ov-france1.09vpn.com"
+    }
    }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00085 proxy",
+   "server": "213.202.208.199",
+   "server_port": 7001,
+   "method": "aes-256-gcm",
+   "password": "RexnBgU7EV5ADxG"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00086 proxy",
+   "server": "94.156.250.148",
+   "server_port": 7001,
+   "method": "aes-256-gcm",
+   "password": "RexnBgU7EV5ADxG"
   },
   {
    "type": "vmess",
    "tag": "00087 proxy",
    "server": "47.244.120.197",
-   "server_port": 44867,
-   "uuid": "845e6b08-2919-4290-ade0-5dc7dcea59ca",
+   "server_port": 36703,
+   "uuid": "45b83519-9c4f-4052-a11b-02e017b636d4",
    "security": "auto",
    "alter_id": 0,
    "authenticated_length": true,
    "packet_encoding": "xudp",
    "transport": {
     "type": "ws",
-    "path": "/arki",
-    "headers": {
-     "Host": "47.244.120.197"
-    }
+    "path": "/arki"
    }
   },
   {
-   "type": "vmess",
+   "type": "vless",
    "tag": "00088 proxy",
-   "server": "continent-urw-caribbean-respective.trycloudflare.com",
-   "server_port": 443,
-   "uuid": "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "continent-urw-caribbean-respective.trycloudflare.com"
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
-    "headers": {
-     "Host": "continent-urw-caribbean-respective.trycloudflare.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00089 proxy",
-   "server": "8.6.112.86",
-   "server_port": 8080,
-   "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "free.nadun.store"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00090 proxy",
-   "server": "149.88.23.202",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vless",
-   "tag": "00091 proxy",
    "server": "104.18.37.228",
    "server_port": 8080,
    "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
@@ -1217,7 +1164,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00092 proxy",
+   "tag": "00089 proxy",
    "server": "141.98.101.181",
    "server_port": 443,
    "method": "aes-128-gcm",
@@ -1225,11 +1172,26 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "00093 proxy",
+   "tag": "00090 proxy",
    "server": "141.98.101.178",
    "server_port": 443,
    "method": "aes-128-gcm",
    "password": "shadowsocks"
+  },
+  {
+   "type": "vless",
+   "tag": "00091 proxy",
+   "server": "57.129.41.216",
+   "server_port": 80,
+   "uuid": "7d90f043-ed7f-40c9-ac2f-352987904958",
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/vless/",
+    "headers": {
+     "Host": "ov-germany1.09vpn.com"
+    }
+   }
   }
  ],
  "endpoints": [],

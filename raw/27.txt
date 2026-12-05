@@ -3,456 +3,518 @@
   {
    "type": "vless",
    "tag": "00001 proxy",
-   "server": "p1real1.greewebservices.ir",
-   "server_port": 1230,
-   "uuid": "ac2cd4f1-769a-4702-a1ea-e102541519d2",
+   "server": "fi.alderfield.apruxdomain.xyz",
+   "server_port": 8443,
+   "uuid": "96c05d38-f509-4968-8970-4a11918983ec",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "play.googleapis.com",
+    "server_name": "chatgpt.com",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-     "short_id": "9b60d3"
+     "public_key": "ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw",
+     "short_id": ""
     }
+   },
+   "transport": {
+    "type": "grpc",
+    "service_name": "api"
    }
   },
   {
    "type": "vless",
    "tag": "00002 proxy",
-   "server": "188.114.97.7",
+   "server": "138.124.104.132",
    "server_port": 443,
-   "uuid": "84ec512f-36c1-4fd3-93ee-f04f1307e7fd",
+   "uuid": "ccfeb51c-4d82-498c-a35a-d5681e2e17ef",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.comoiran.ir",
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
+    "server_name": "pl.lolvpn.online",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/api/v1/flights/dest-nl/price-stream",
-    "headers": {
-     "Host": "www.comoiran.ir"
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "YUAwVkUNKNPdzbOKH6L4KKC4-RtEXIMjFgq4mj_vk1E",
+     "short_id": "de6134e3a86b1180"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00003 proxy",
-   "server": "www.comoiran.ir",
-   "server_port": 443,
-   "uuid": "84ec512f-36c1-4fd3-93ee-f04f1307e7fd",
+   "server": "13.143.137.15",
+   "server_port": 31010,
+   "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.comoiran.ir",
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
+    "server_name": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/api/v1/flights/dest-de/price-stream",
-    "headers": {
-     "Host": "www.comoiran.ir"
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E",
+     "short_id": "2fb1f0c5f355bb10"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00004 proxy",
-   "server": "cdn.uploadboy.info",
-   "server_port": 443,
-   "uuid": "84ec512f-36c1-4fd3-93ee-f04f1307e7fd",
+   "server": "104.20.0.89",
+   "server_port": 2053,
+   "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.comoiran.ir",
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
+    "server_name": "farsnewsir.pages.dev",
+    "insecure": false
    },
    "transport": {
     "type": "ws",
-    "path": "/api/v1/flights/dest-de/price-stream",
+    "path": "/",
     "headers": {
-     "Host": "www.comoiran.ir"
+     "Host": "farsnewsir.pages.dev"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00005 proxy",
-   "server": "8.6.112.0",
-   "server_port": 443,
-   "uuid": "320d3e8e-59d7-4389-90cf-da4a9be248bf",
+   "server": "31.57.211.76",
+   "server_port": 8443,
+   "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "insecure": false,
+    "server_name": "thumbs.larchstatic.com",
     "utls": {
      "enabled": true,
      "fingerprint": "firefox"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "worker3.gogimi1942.workers.dev"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8",
+     "short_id": "441f606393768ae4"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00006 proxy",
-   "server": "dan.appict.vip",
-   "server_port": 3443,
-   "uuid": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc",
-   "flow": "xtls-rprx-vision",
+   "server": "135.126.63.88",
+   "server_port": 38812,
+   "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "dan.appict.vip",
+    "server_name": "ae.jetstoreapp.ru",
     "utls": {
      "enabled": true,
      "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg",
-     "short_id": "419f18419de495ed"
+     "public_key": "OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk",
+     "short_id": "caf16a472b63e11b"
     }
+   },
+   "transport": {
+    "type": "grpc",
+    "service_name": "8b42df25bd3a"
    }
   },
   {
    "type": "vless",
    "tag": "00007 proxy",
-   "server": "p1real3.greewebservices.ir",
-   "server_port": 1250,
-   "uuid": "ac2cd4f1-769a-4702-a1ea-e102541519d2",
+   "server": "kd1.kr.fastline0927.com",
+   "server_port": 443,
+   "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "play.googleapis.com",
+    "server_name": "erp.earsheen.com",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     },
     "reality": {
      "enabled": true,
-     "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-     "short_id": "9b60d3"
+     "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
+     "short_id": "0a8811f9c2090394"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00008 proxy",
-   "server": "comoiran.ir",
+   "server": "144.124.236.237",
    "server_port": 443,
-   "uuid": "84ec512f-36c1-4fd3-93ee-f04f1307e7fd",
+   "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
    "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "comoiran.ir",
-    "insecure": false,
-    "alpn": [
-     "h2",
-     "http/1.1"
-    ],
+    "server_name": "nl1.nfnpx.online",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+     "short_id": "76fcb5564b425e62"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00009 proxy",
-   "server": "188.114.99.0",
-   "server_port": 443,
-   "uuid": "84ec512f-36c1-4fd3-93ee-f04f1307e7fd",
+   "server": "62.210.91.2",
+   "server_port": 23576,
+   "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.comoiran.ir",
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
-    "utls": {
+    "server_name": "fuck.rkn",
+    "reality": {
      "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/api/v1/flights/dest-gb/price-stream",
-    "headers": {
-     "Host": "www.comoiran.ir"
+     "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+     "short_id": "01"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00010 proxy",
-   "server": "45.145.56.45",
+   "server": "89.124.99.206",
    "server_port": 443,
-   "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+   "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "45.145.56.78",
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
+    "server_name": "nl3.nfnpx.online",
     "utls": {
      "enabled": true,
-     "fingerprint": "edge"
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+     "short_id": "76fcb5564b425e62"
     }
-   },
-   "transport": {
-    "type": "grpc",
-    "service_name": ""
    }
   },
   {
    "type": "vless",
    "tag": "00011 proxy",
-   "server": "p11real2.greewebservices.ir",
-   "server_port": 1030,
-   "uuid": "ac2cd4f1-769a-4702-a1ea-e102541519d2",
+   "server": "178.107.54.36",
+   "server_port": 443,
+   "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "play.googleapis.com",
+    "server_name": "api.guidalence.org",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "safari"
     },
     "reality": {
      "enabled": true,
-     "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-     "short_id": "9b60d3"
+     "public_key": "oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ",
+     "short_id": "be15ef12ff45"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00012 proxy",
-   "server": "p11real3.greewebservices.ir",
-   "server_port": 1040,
-   "uuid": "ac2cd4f1-769a-4702-a1ea-e102541519d2",
+   "server": "48.103.138.70",
+   "server_port": 443,
+   "uuid": "7ac56eba-2ff3-432c-97bc-299cda36a51f",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "play.googleapis.com",
+    "server_name": "48.103.138.70",
+    "insecure": false,
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-     "short_id": "9b60d3"
+     "fingerprint": "firefox"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00013 proxy",
-   "server": "my-kajang-01.822997.xyz",
-   "server_port": 50022,
-   "uuid": "31860780-52e5-4778-883f-899b6a478a0e",
+   "server": "188.130.231.26",
+   "server_port": 8506,
+   "uuid": "736748de-cc2a-4ce9-8cf2-2ddd414603a2",
    "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "apple.com",
+    "server_name": "kivoro.karzino-connected.com",
+    "insecure": false,
     "utls": {
      "enabled": true,
-     "fingerprint": "ios"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs",
-     "short_id": "0e27c135"
+     "fingerprint": "firefox"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00014 proxy",
-   "server": "p1real4.greewebservices.ir",
-   "server_port": 1260,
-   "uuid": "ac2cd4f1-769a-4702-a1ea-e102541519d2",
+   "server": "188.130.231.28",
+   "server_port": 8506,
+   "uuid": "29b35931-5e4f-434f-8f5a-615b6bd6f0a6",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "play.googleapis.com",
+    "server_name": "hosufa.karzino-connected.com",
+    "insecure": false,
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-     "short_id": "9b60d3"
+     "fingerprint": "firefox"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00015 proxy",
-   "server": "141.98.190.154",
-   "server_port": 8232,
-   "uuid": "b3abcc53-d116-43f2-99a8-0f1fe342223b",
+   "server": "www.iran-technology.com",
+   "server_port": 443,
+   "uuid": "8e898e7b-158d-4505-a490-8e7ee8a81767",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.iran-technology.com",
+    "insecure": false
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/ZxCvBnM!2345qWeRtYui1EN",
+    "headers": {
+     "Host": "www.iran-technology.com"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00016 proxy",
+   "server": "87.199.131.94",
+   "server_port": 443,
+   "uuid": "005d4433-9b88-4423-8c83-29b821feee10",
    "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "made.roamnotes.site",
+    "server_name": "kurtaffe.kid0k.online",
     "utls": {
      "enabled": true,
      "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "IE73vL1-Vu0XledeZafUm2vO34wfz3YKbrLKb-dBUho",
-     "short_id": "053278d11d4d9ae5"
+     "public_key": "W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE",
+     "short_id": "ff776ff77be48b88"
     }
    }
   },
   {
-   "type": "vmess",
-   "tag": "00016 proxy",
-   "server": "67.220.95.3",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
    "type": "vless",
    "tag": "00017 proxy",
-   "server": "82.22.134.13",
-   "server_port": 25001,
-   "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-   "flow": "xtls-rprx-vision",
+   "server": "194.58.60.215",
+   "server_port": 443,
+   "uuid": "bbb7325b-e324-4bc5-a84c-d63bc1980891",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "cdn.amplitude.com",
+    "server_name": "node43.lmdscdn.ru",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY",
-     "short_id": "8fdcde3347a98cd6"
+     "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
+     "short_id": "3875a0b21c03c557"
     }
+   },
+   "transport": {
+    "type": "grpc",
+    "service_name": "livestreamcontent"
    }
   },
   {
    "type": "vless",
    "tag": "00018 proxy",
-   "server": "191.217.243.77",
-   "server_port": 8443,
-   "uuid": "d6f86ea2-e932-1b5c-aa54-e5203d42c173",
+   "server": "27.102.129.91",
+   "server_port": 443,
+   "uuid": "3904fbb9-6981-4269-9ee3-a05ca187f964",
    "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "charts.larchstatic.com",
+    "server_name": "erp.earsheen.com",
     "utls": {
      "enabled": true,
      "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw",
-     "short_id": "165001f96060b6bd"
+     "public_key": "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U",
+     "short_id": "0a8811f9c2090394"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00019 proxy",
-   "server": "87.58.203.22",
-   "server_port": 8443,
-   "uuid": "a8020798-f118-4783-b531-180a8d14c1bc",
+   "server": "app.streamru20.net",
+   "server_port": 443,
+   "uuid": "8f6bee28-ec43-4b0b-8fd9-69c5c5caeb6f",
    "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "nl8.zelviroi.org",
+    "server_name": "app.streamru20.net",
     "utls": {
      "enabled": true,
      "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
-     "short_id": "7da3ba09a037e956"
+     "public_key": "F4Pcs6y7Z1qQxerqdx5hpWhulXoU5LvmINsWH82munc",
+     "short_id": "15e256cf"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00020 proxy",
-   "server": "31.76.59.83",
-   "server_port": 2053,
-   "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+   "server": "67.216.218.54",
+   "server_port": 443,
+   "uuid": "2e16571a-9285-4d9a-af71-1d0ec69cf0e1",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.lufthansa.com",
+    "server_name": "www.amazon.com",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "rhjILTaSHn11YKKpCjIA5lfPiCMxUWszEGBPMcH8tGU",
-     "short_id": "98facc870c7c47eb"
+     "public_key": "XzzXkUSriypVW2uJqErAsFyKqDpx3iPk2RnJ_AfaHmc",
+     "short_id": "e657110f8183"
     }
-   },
-   "transport": {
-    "type": "grpc",
-    "service_name": "grpc-service"
    }
   },
   {
    "type": "vless",
    "tag": "00021 proxy",
+   "server": "103.234.53.85",
+   "server_port": 443,
+   "uuid": "6495846c-991c-4e99-a555-da4f06599c4b",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.apple.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "QWNeFVmJBxtOl64IBIAY5o1ism_k7QxxIFvxo3ogoRg",
+     "short_id": "ad9b6a66314311a0"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00022 proxy",
+   "server": "194.61.121.148",
+   "server_port": 443,
+   "uuid": "9f3cb3ca-1f77-4ea6-ba3c-022c9dad53e9",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "pl.greatecloud.com",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00023 proxy",
+   "server": "192.238.162.41",
+   "server_port": 443,
+   "uuid": "7858b795-6585-4b85-974b-2130209d16a8",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.hhgaa.cc",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE",
+     "short_id": "c5967a84c78d02d3"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00024 proxy",
+   "server": "us.srv.fx-srv.org",
+   "server_port": 8443,
+   "uuid": "64f77dbe-1996-0348-9856-f8c2184ddb9e",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "us.srv.fx-srv.org",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "zj96A3uit1oY9lhDa6Tq6RQSt8nkOK9FvxsraIT1-2c",
+     "short_id": "cff755b6abaaac41"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00025 proxy",
    "server": "xray-c02-3pkt1e.cranl.net",
    "server_port": 443,
    "uuid": "7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370",
@@ -476,108 +538,23 @@
   },
   {
    "type": "vless",
-   "tag": "00022 proxy",
-   "server": "oo.000-3.kdns.fr",
-   "server_port": 443,
-   "uuid": "33275620-4a54-4c21-b7e2-4297f07ee92d",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "oo.000-3.kdns.fr",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "grpc",
-    "service_name": "WOFNSzCcoVH9g5t0EwoIXDVs"
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00023 proxy",
-   "server": "ooo.000-3.kdns.fr",
-   "server_port": 443,
-   "uuid": "33275620-4a54-4c21-b7e2-4297f07ee92d",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "ooo.000-3.kdns.fr",
-    "insecure": false,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "grpc",
-    "service_name": "WOFNSzCcoVH9g5t0EwoIXDVs"
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00024 proxy",
-   "server": "13.143.67.245",
-   "server_port": 443,
-   "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.nokia.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "su9BR8wuVzEIqOyGe86KUp2ZfEqSJbfOlQVhzql9xFQ",
-     "short_id": "397921f284dc112d"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00025 proxy",
-   "server": "82.22.134.13",
-   "server_port": 25001,
-   "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "cdn.amplitude.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY",
-     "short_id": "8fdcde3347a98cd6"
-    }
-   }
-  },
-  {
-   "type": "vless",
    "tag": "00026 proxy",
-   "server": "vpn-4b16.al1.wcloud.pw",
-   "server_port": 443,
-   "uuid": "012c68c0-8f80-4f42-a6c3-1c30b775c2c1",
+   "server": "my-kajang-01.822997.xyz",
+   "server_port": 50022,
+   "uuid": "31860780-52e5-4778-883f-899b6a478a0e",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "vpn-4b16.al1.wcloud.pw",
+    "server_name": "apple.com",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "ios"
     },
     "reality": {
      "enabled": true,
-     "public_key": "OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0",
-     "short_id": "dcbb245cace3e01e"
+     "public_key": "o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs",
+     "short_id": "0e27c135"
     }
    }
   }
