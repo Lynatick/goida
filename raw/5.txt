@@ -1,575 +1,223 @@
 {
  "outbounds": [
   {
-   "type": "vless",
+   "type": "shadowsocks",
    "tag": "00001 proxy",
-   "server": "169.40.42.74",
-   "server_port": 443,
-   "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "yahoo.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "short_id": "c39cc7310a"
-    }
-   }
+   "server": "80.253.251.2",
+   "server_port": 1080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_"
   },
   {
-   "type": "vmess",
+   "type": "shadowsocks",
    "tag": "00002 proxy",
-   "server": "134.195.196.211",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00003 proxy",
-   "server": "38.110.1.246",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00004 proxy",
-   "server": "www.windowsmsidownloads.com",
+   "server": "8.211.57.86",
    "server_port": 443,
-   "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.windowsmsidownloads.com"
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/truth"
-   }
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
-   "type": "vmess",
+   "type": "shadowsocks",
+   "tag": "00003 proxy",
+   "server": "8.209.119.13",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00004 proxy",
+   "server": "8.211.56.132",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
    "tag": "00005 proxy",
-   "server": "154.47.19.225",
-   "server_port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "xmfhlpy.com"
-   }
+   "server": "47.91.78.232",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
-   "type": "vmess",
+   "type": "shadowsocks",
    "tag": "00006 proxy",
-   "server": "38.110.1.246",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
+   "server": "8.209.80.17",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
    "type": "shadowsocks",
    "tag": "00007 proxy",
-   "server": "149.40.57.134",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+   "server": "47.91.73.73",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
    "type": "shadowsocks",
    "tag": "00008 proxy",
-   "server": "141.98.101.181",
+   "server": "8.211.33.153",
    "server_port": 443,
-   "method": "aes-128-gcm",
-   "password": "shadowsocks"
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
-   "type": "vmess",
+   "type": "shadowsocks",
    "tag": "00009 proxy",
-   "server": "38.91.107.49",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
+   "server": "8.211.53.194",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
    "type": "shadowsocks",
    "tag": "00010 proxy",
-   "server": "82.38.31.215",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+   "server": "47.91.75.127",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
    "type": "shadowsocks",
    "tag": "00011 proxy",
-   "server": "82.38.31.180",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
+   "server": "47.245.170.82",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
    "type": "shadowsocks",
    "tag": "00012 proxy",
-   "server": "82.38.31.35",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+   "server": "47.254.143.169",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
    "type": "shadowsocks",
    "tag": "00013 proxy",
-   "server": "82.38.31.66",
+   "server": "8.209.117.187",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00014 proxy",
+   "server": "47.254.170.95",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00015 proxy",
+   "server": "8.209.80.17",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00016 proxy",
+   "server": "8.220.83.236",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00017 proxy",
+   "server": "leviko-de5280.shopingggg.ir",
    "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "2bys77ppnat6w2yg"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00018 proxy",
+   "server": "leviko-de7001.shopingggg.ir",
+   "server_port": 443,
+   "method": "chacha20-ietf-poly1305",
+   "password": "SWBJ2eOCrLJkAAA"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00019 proxy",
+   "server": "8.211.31.20",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "vmess",
+   "tag": "00020 proxy",
+   "server": "avgobeat.org",
+   "server_port": 443,
+   "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "avgobeat.org",
+    "insecure": false
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/linkvws",
+    "headers": {
+     "Host": "avgobeat.org"
+    }
+   }
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00021 proxy",
+   "server": "8.209.80.18",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00022 proxy",
+   "server": "8.220.83.236",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "00023 proxy",
+   "server": "193.29.139.235",
+   "server_port": 443,
    "method": "chacha20-ietf-poly1305",
    "password": "oZIoA69Q8yhcQV8ka3Pa3A"
   },
   {
    "type": "vmess",
-   "tag": "00014 proxy",
-   "server": "38.110.1.246",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "none",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00015 proxy",
-   "server": "82.38.31.199",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "vmess",
-   "tag": "00016 proxy",
-   "server": "84.17.41.2",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00017 proxy",
-   "server": "47.244.120.197",
-   "server_port": 44867,
-   "uuid": "845e6b08-2919-4290-ade0-5dc7dcea59ca",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/arki"
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00018 proxy",
-   "server": "82.118.22.161",
-   "server_port": 443,
-   "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-     "short_id": "fa3ea655619a3e78"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00019 proxy",
-   "server": "38.91.107.49",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00020 proxy",
-   "server": "38.110.1.246",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00021 proxy",
-   "server": "149.88.23.202",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vless",
-   "tag": "00022 proxy",
-   "server": "169.40.42.35",
-   "server_port": 443,
-   "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "yahoo.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "short_id": "c39cc7310a"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00023 proxy",
-   "server": "82.38.31.205",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "vmess",
    "tag": "00024 proxy",
-   "server": "152.67.8.205",
-   "server_port": 80,
-   "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "in-152.67.8.205-0250"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00025 proxy",
-   "server": "152.67.8.205",
-   "server_port": 80,
-   "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/"
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00026 proxy",
-   "server": "152.67.8.205",
-   "server_port": 80,
-   "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "in-152.67.8.205-0179"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00027 proxy",
-   "server": "188.114.96.1",
+   "server": "www.gptcloudai.com",
    "server_port": 443,
-   "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
+   "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
    "security": "auto",
    "alter_id": 0,
    "authenticated_length": true,
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.windowsmsidownloads.com"
+    "insecure": false
    },
    "transport": {
     "type": "ws",
     "path": "/truth",
     "headers": {
-     "Host": "www.windowsmsidownloads.com"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00028 proxy",
-   "server": "169.197.142.22",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00029 proxy",
-   "server": "134.195.196.211",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00030 proxy",
-   "server": "38.91.107.49",
-   "server_port": 18000,
-   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00031 proxy",
-   "server": "wwww.speedtest.org",
-   "server_port": 443,
-   "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.windowsmsidownloads.com"
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/truth",
-    "headers": {
-     "Host": "www.windowsmsidownloads.com"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00032 proxy",
-   "server": "152.67.8.205",
-   "server_port": 80,
-   "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "in-152.67.8.205-0202"
-    }
-   }
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00033 proxy",
-   "server": "82.38.31.214",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ"
-  },
-  {
-   "type": "vmess",
-   "tag": "00034 proxy",
-   "server": "47.244.120.197",
-   "server_port": 23026,
-   "uuid": "b9de1bc9-baa7-41ac-86f7-ccd59695cb21",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/arki",
-    "headers": {
-     "Host": "47.244.120.197"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00035 proxy",
-   "server": "129.146.77.248",
-   "server_port": 39495,
-   "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/cctv13.m3u8"
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00036 proxy",
-   "server": "saas.sin.fan",
-   "server_port": 443,
-   "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "vp18.1145678.xyz",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "vp18.1145678.xyz"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00037 proxy",
-   "server": "191.101.44.113",
-   "server_port": 32498,
-   "uuid": "e8b1e648-61d0-4d2b-b201-42ac356208c0",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "pL7pLCpUYQ1D8OM_WxZfLRKtc_gsXJ161YCkEuF6wG4",
-     "short_id": "8c026d7eeacbc2b5"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00038 proxy",
-   "server": "191.101.44.113",
-   "server_port": 32498,
-   "uuid": "e8b1e648-61d0-4d2b-b201-42ac356208c0",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "pL7pLCpUYQ1D8OM_WxZfLRKtc_gsXJ161YCkEuF6wG4",
-     "short_id": "8c026d7eeacbc2b5"
-    }
-   }
-  },
-  {
-   "type": "vmess",
-   "tag": "00039 proxy",
-   "server": "104.21.15.251",
-   "server_port": 443,
-   "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/truth",
-    "headers": {
-     "Host": "www.windowssearchtools.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00040 proxy",
-   "server": "169.40.42.163",
-   "server_port": 443,
-   "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "yahoo.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-     "short_id": "c39cc7310a"
+     "Host": "www.gptcloudai.com"
     }
    }
   }
