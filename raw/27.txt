@@ -1,165 +1,201 @@
 {
  "outbounds": [
   {
-   "type": "shadowsocks",
-   "tag": "00001 proxy",
-   "server": "3.250.33.119",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-  },
-  {
    "type": "vless",
-   "tag": "00002 proxy",
-   "server": "81.94.148.114",
-   "server_port": 443,
-   "uuid": "cf2bc205-93c8-4243-bbdb-a6509e9ff9a1",
-   "flow": "xtls-rprx-vision",
+   "tag": "00001 proxy",
+   "server": "lite-gr2.zivoryx.ir",
+   "server_port": 8880,
+   "uuid": "34d58b4e-26c6-4a61-85e6-370edd68ba58",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid",
+    "server_name": "lite-gr2.zivoryx.ir",
+    "insecure": false,
+    "alpn": [
+     "h2"
+    ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0",
-     "short_id": "4d3068f7578dd33d"
     }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/lite",
+    "headers": {
+     "Host": "lite-gr2.zivoryx.ir"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "00002 proxy",
+   "server": "liteping2.iblueweb.casa",
+   "server_port": 2082,
+   "uuid": "34d58b4e-26c6-4a61-85e6-370edd68ba58",
+   "security": "auto",
+   "alter_id": 0,
+   "authenticated_length": true,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "insecure": false,
+    "alpn": [
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/"
    }
   },
   {
    "type": "vless",
    "tag": "00003 proxy",
-   "server": "467753211adhhd26433.panlora.ir",
-   "server_port": 3390,
-   "uuid": "1cb82b51-4949-4f59-93b7-d51052454c9a",
+   "server": "litesw.zivoryx.ir",
+   "server_port": 8787,
+   "uuid": "34d58b4e-26c6-4a61-85e6-370edd68ba58",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.hetzner.com",
+    "server_name": "litesw.zivoryx.ir",
+    "insecure": false,
+    "alpn": [
+     "h2"
+    ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE",
-     "short_id": "9791feaccc1ca4d8"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/lite",
+    "headers": {
+     "Host": "litesw.zivoryx.ir"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00004 proxy",
-   "server": "fi12.h1cloud.net",
-   "server_port": 25346,
-   "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
-   "flow": "xtls-rprx-vision",
+   "server": "litegb.zivoryx.ir",
+   "server_port": 2083,
+   "uuid": "34d58b4e-26c6-4a61-85e6-370edd68ba58",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "cdn-fi.floweb.club",
+    "server_name": "litegb.zivoryx.ir",
+    "insecure": false,
+    "alpn": [
+     "h2"
+    ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w",
-     "short_id": "f4b172a5760c2a5a"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/lite",
+    "headers": {
+     "Host": "litegb.zivoryx.ir"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00005 proxy",
-   "server": "119.8.35.253",
+   "server": "liteit.zivoryx.ir",
    "server_port": 443,
-   "uuid": "1b30f413-2865-4d40-9146-4207778718cd",
-   "flow": "xtls-rprx-vision",
+   "uuid": "34d58b4e-26c6-4a61-85e6-370edd68ba58",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "cdn-fastly.deb.debian.org",
+    "server_name": "liteit.zivoryx.ir",
+    "insecure": false,
+    "alpn": [
+     "h2"
+    ],
     "utls": {
      "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "NbCpSxSsH1AxAXcIFOqBmkUwGHTczS-PapSjPumnfEM",
-     "short_id": "407a3b9765d3"
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/lite",
+    "headers": {
+     "Host": "liteit.zivoryx.ir"
     }
    }
   },
   {
-   "type": "shadowsocks",
+   "type": "vless",
    "tag": "00006 proxy",
-   "server": "63.189.192.42",
+   "server": "wwww.fervian.ir",
    "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00007 proxy",
-   "server": "3.250.33.119",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00008 proxy",
-   "server": "176.34.155.68",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-  },
-  {
-   "type": "vless",
-   "tag": "00009 proxy",
-   "server": "119.8.57.234",
-   "server_port": 443,
-   "uuid": "7bfb0c9a-7439-41c8-ad1c-cd922b60c958",
-   "flow": "xtls-rprx-vision",
+   "uuid": "0dfd64b9-3592-40dd-a73a-194a5686cdc2",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "dl-cdn.alpinelinux.org",
+    "server_name": "tgju.org",
     "utls": {
      "enabled": true,
-     "fingerprint": "firefox"
+     "fingerprint": "chrome"
     },
     "reality": {
      "enabled": true,
-     "public_key": "_Nlkwj_llvUBhkQp4-D0IPj1TgzkNZgv2b0Jh-h1Q2A",
-     "short_id": "67e6636dead966b6"
+     "public_key": "I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM",
+     "short_id": "625ca087"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "00010 proxy",
-   "server": "119.8.35.253",
-   "server_port": 443,
-   "uuid": "1b30f413-2865-4d40-9146-4207778718cd",
+   "tag": "00007 proxy",
+   "server": "87.242.127.51",
+   "server_port": 12496,
+   "uuid": "c17d8208-1cdc-44cb-a16d-4484a9356396",
    "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "cdn-fastly.deb.debian.org",
+    "server_name": "pl29.static-s3.org",
     "utls": {
      "enabled": true,
      "fingerprint": "firefox"
     },
     "reality": {
      "enabled": true,
-     "public_key": "NbCpSxSsH1AxAXcIFOqBmkUwGHTczS-PapSjPumnfEM",
-     "short_id": "407a3b9765d3"
+     "public_key": "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ",
+     "short_id": "8e9a2ce5d3aafcbd"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00008 proxy",
+   "server": "5.59.205.115",
+   "server_port": 2096,
+   "uuid": "7cd4f1f1-92ae-4ca4-a1b2-605d052e1a4c",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "connect2.chaihonasup.top",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "e0XN30P1ZG-DhBC7IZsrkXOuEnI9dgOOurKdptQKt1Q",
+     "short_id": "fff3b566e03082ee"
     }
    }
   }
