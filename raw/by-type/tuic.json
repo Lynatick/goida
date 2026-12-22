@@ -37,16 +37,14 @@
   {
    "type": "tuic",
    "tag": "00003 proxy",
-   "server": "198.247.70.193",
+   "server": "198.247.124.153",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
    "password": "alvin9999.com",
-   "congestion_control": "bbr",
-   "udp_relay_mode": "native",
+   "congestion_control": "cubic",
    "tls": {
     "enabled": true,
     "server_name": "quick2.634570.xyz",
-    "insecure": true,
     "alpn": [
      "h3"
     ]
@@ -64,6 +62,7 @@
    "tls": {
     "enabled": true,
     "server_name": "quick2.634570.xyz",
+    "insecure": true,
     "alpn": [
      "h3"
     ]
@@ -76,6 +75,8 @@
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
    "password": "alvin9999.com",
+   "congestion_control": "bbr",
+   "udp_relay_mode": "native",
    "tls": {
     "enabled": true,
     "server_name": "quick2.634570.xyz",
@@ -87,12 +88,10 @@
   {
    "type": "tuic",
    "tag": "00006 proxy",
-   "server": "quick2.634570.xyz",
+   "server": "198.247.70.193",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
    "password": "alvin9999.com",
-   "congestion_control": "cubic",
-   "udp_relay_mode": "native",
    "tls": {
     "enabled": true,
     "server_name": "quick2.634570.xyz",
@@ -112,7 +111,7 @@
    "udp_relay_mode": "native",
    "tls": {
     "enabled": true,
-    "server_name": "quick2.634570.xyz_tag=M003-260806",
+    "server_name": "quick2.634570.xyz",
     "alpn": [
      "h3"
     ]
@@ -121,6 +120,23 @@
   {
    "type": "tuic",
    "tag": "00008 proxy",
+   "server": "quick2.634570.xyz",
+   "server_port": 33556,
+   "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
+   "password": "alvin9999.com",
+   "congestion_control": "cubic",
+   "udp_relay_mode": "native",
+   "tls": {
+    "enabled": true,
+    "server_name": "quick2.634570.xyz_tag=M003-260806",
+    "alpn": [
+     "h3"
+    ]
+   }
+  },
+  {
+   "type": "tuic",
+   "tag": "00009 proxy",
    "server": "quick2.634570.xyz",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
@@ -137,7 +153,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00009 proxy",
+   "tag": "00010 proxy",
    "server": "quick2.634570.xyz",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
@@ -152,7 +168,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00010 proxy",
+   "tag": "00011 proxy",
    "server": "quick2.634570.xyz",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
@@ -168,7 +184,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00011 proxy",
+   "tag": "00012 proxy",
    "server": "07579ade-tpneo0-u5ip77-duku.sj.gotochinatown.net",
    "server_port": 443,
    "uuid": "8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9",
@@ -185,7 +201,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00012 proxy",
+   "tag": "00013 proxy",
    "server": "04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net",
    "server_port": 443,
    "uuid": "c11ff50c-f582-11ee-94df-f23c9164ca5d",
@@ -202,7 +218,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00013 proxy",
+   "tag": "00014 proxy",
    "server": "179.254.94.184",
    "server_port": 8444,
    "uuid": "c6898f49-359a-4211-b2f2-dad8af91ecf8",
@@ -220,7 +236,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00014 proxy",
+   "tag": "00015 proxy",
    "server": "104.105.139.38",
    "server_port": 443,
    "uuid": "cd1b0ae0-4010-11ee-953a-f23c9164ca5d",
@@ -237,12 +253,13 @@
   },
   {
    "type": "tuic",
-   "tag": "00015 proxy",
-   "server": "198.247.124.153",
+   "tag": "00016 proxy",
+   "server": "198.247.70.193",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
    "password": "alvin9999.com",
    "congestion_control": "cubic",
+   "udp_relay_mode": "native",
    "tls": {
     "enabled": true,
     "server_name": "quick2.634570.xyz",
@@ -253,7 +270,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00016 proxy",
+   "tag": "00017 proxy",
    "server": "198.247.70.193",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
@@ -269,7 +286,7 @@
   },
   {
    "type": "tuic",
-   "tag": "00017 proxy",
+   "tag": "00018 proxy",
    "server": "quick2.634570.xyz",
    "server_port": 33556,
    "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
