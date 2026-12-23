@@ -1,8 +1,29 @@
 {
  "outbounds": [
   {
-   "type": "vmess",
+   "type": "vless",
    "tag": "00001 proxy",
+   "server": "153.52.92.229",
+   "server_port": 36574,
+   "uuid": "9aa0bb8a-f24d-4643-b503-eaf08723ac79",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "play.google.com",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0",
+     "short_id": "ee67d8"
+    }
+   }
+  },
+  {
+   "type": "vmess",
+   "tag": "00002 proxy",
    "server": "87.107.168.243",
    "server_port": 8989,
    "uuid": "f93ecc82-7291-481c-afb7-f59449c701ac",
@@ -13,7 +34,7 @@
   },
   {
    "type": "vmess",
-   "tag": "00002 proxy",
+   "tag": "00003 proxy",
    "server": "153.52.92.229",
    "server_port": 11652,
    "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
