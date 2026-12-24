@@ -3,50 +3,107 @@
   {
    "type": "vless",
    "tag": "00001 proxy",
-   "server": "153.52.92.229",
-   "server_port": 36574,
-   "uuid": "9aa0bb8a-f24d-4643-b503-eaf08723ac79",
+   "server": "lite-gr2.zivoryx.ir",
+   "server_port": 8880,
+   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "play.google.com",
+    "server_name": "lite-gr2.zivoryx.ir",
+    "insecure": false,
+    "alpn": [
+     "h2"
+    ],
     "utls": {
      "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0",
-     "short_id": "ee67d8"
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/lite",
+    "headers": {
+     "Host": "lite-gr2.zivoryx.ir"
     }
    }
   },
   {
    "type": "vmess",
    "tag": "00002 proxy",
-   "server": "87.107.168.243",
-   "server_port": 8989,
-   "uuid": "f93ecc82-7291-481c-afb7-f59449c701ac",
-   "security": "aes-128-gcm",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00003 proxy",
-   "server": "153.52.92.229",
-   "server_port": 11652,
-   "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+   "server": "liteping2.iblueweb.casa",
+   "server_port": 2082,
+   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
    "security": "auto",
    "alter_id": 0,
    "authenticated_length": true,
    "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "insecure": false,
+    "alpn": [
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
    "transport": {
     "type": "ws",
-    "path": "SwagMeli",
+    "path": "/"
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00003 proxy",
+   "server": "litesw.zivoryx.ir",
+   "server_port": 8787,
+   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "litesw.zivoryx.ir",
+    "insecure": false,
+    "alpn": [
+     "h2"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/lite",
     "headers": {
-     "Host": "SwagMeli"
+     "Host": "litesw.zivoryx.ir"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00004 proxy",
+   "server": "litegb.zivoryx.ir",
+   "server_port": 2083,
+   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "litegb.zivoryx.ir",
+    "insecure": false,
+    "alpn": [
+     "h2"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/lite",
+    "headers": {
+     "Host": "litegb.zivoryx.ir"
     }
    }
   }
