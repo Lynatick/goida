@@ -8,7 +8,11 @@
     "00001 proxy",
     "00002 proxy",
     "00003 proxy",
-    "00004 proxy"
+    "00004 proxy",
+    "00005 proxy",
+    "00006 proxy",
+    "00007 proxy",
+    "00008 proxy"
    ],
    "default": "Автовыбор · YouTube",
    "interrupt_exist_connections": true
@@ -20,7 +24,11 @@
     "00001 proxy",
     "00002 proxy",
     "00003 proxy",
-    "00004 proxy"
+    "00004 proxy",
+    "00005 proxy",
+    "00006 proxy",
+    "00007 proxy",
+    "00008 proxy"
    ],
    "url": "https://www.youtube.com/generate_204",
    "interval": "3m",
@@ -30,107 +38,176 @@
   {
    "type": "vless",
    "tag": "00001 proxy",
-   "server": "lite-gr2.zivoryx.ir",
-   "server_port": 8880,
-   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
+   "server": "fiosite.linvora.ir",
+   "server_port": 8080,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "lite-gr2.zivoryx.ir",
-    "insecure": false,
-    "alpn": [
-     "h2"
-    ],
+    "server_name": "graphs.4cdn.de",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/lite",
-    "headers": {
-     "Host": "lite-gr2.zivoryx.ir"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "0A7sOYCZMqgAtqXXIj4WBn2QwwJG_buhw3QHlq_yK1I",
+     "short_id": "3c0a0faa0e1eb0ee"
     }
    }
   },
   {
-   "type": "vmess",
+   "type": "vless",
    "tag": "00002 proxy",
-   "server": "liteping2.iblueweb.casa",
-   "server_port": 2082,
-   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
+   "server": "one.cebi.linvora.ir",
+   "server_port": 443,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "insecure": false,
-    "alpn": [
-     "http/1.1"
-    ],
+    "server_name": "graphs.4cdn.de",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "yP4j09L9jUdkIn_ZpXK5osze99go3kJ433Gx37TDGnk",
+     "short_id": "7e6955b9a684db83"
     }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/"
    }
   },
   {
    "type": "vless",
    "tag": "00003 proxy",
-   "server": "litesw.zivoryx.ir",
-   "server_port": 8787,
-   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
+   "server": "kmo.mobile-shahab.ir",
+   "server_port": 8080,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "litesw.zivoryx.ir",
-    "insecure": false,
-    "alpn": [
-     "h2"
-    ],
+    "server_name": "tgju.org",
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/lite",
-    "headers": {
-     "Host": "litesw.zivoryx.ir"
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "-IP6ubcZJ-a8dup_Tn_3a45OsGHleYbLFe75qplf4io",
+     "short_id": "3e66a5a1f5f32d0e"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00004 proxy",
-   "server": "litegb.zivoryx.ir",
-   "server_port": 2083,
-   "uuid": "bdfee175-0644-47d0-ac5a-1b10a42629d2",
+   "server": "static.253.111.98.91.clients.your-server.de",
+   "server_port": 443,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "litegb.zivoryx.ir",
+    "server_name": "static.131.236.224.46.clients.your-server.de",
     "insecure": false,
     "alpn": [
-     "h2"
+     "h2",
+     "http/1.1"
     ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/lite",
-    "headers": {
-     "Host": "litegb.zivoryx.ir"
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00005 proxy",
+   "server": "myso.mobileahmadreza.ir",
+   "server_port": 443,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "graphs.4cdn.de",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "pcDWIdEMbrfBJeqV0acaNtbYnnBqh0avrmpFEIKkWEg",
+     "short_id": "f2d7b972ec2ecc2a"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00006 proxy",
+   "server": "static.144.75.238.62.clients.your-server.de",
+   "server_port": 443,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "static.65.113.98.91.clients.your-server.de",
+    "insecure": false,
+    "alpn": [
+     "h2",
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00007 proxy",
+   "server": "static.3.74.238.62.clients.your-server.de",
+   "server_port": 443,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "static.179.19.42.77.clients.your-server.de",
+    "insecure": false,
+    "alpn": [
+     "h2",
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00008 proxy",
+   "server": "static.127.247.109.65.clients.your-server.de",
+   "server_port": 443,
+   "uuid": "6baac4bf-cf1f-4c94-970b-de08bbf0fa8f",
+   "flow": "xtls-rprx-vision",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "static.65.158.233.167.clients.your-server.de",
+    "insecure": false,
+    "alpn": [
+     "h2",
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
     }
    }
   }

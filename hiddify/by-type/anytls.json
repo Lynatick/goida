@@ -9,7 +9,8 @@
     "00002 proxy",
     "00003 proxy",
     "00004 proxy",
-    "00005 proxy"
+    "00005 proxy",
+    "00006 proxy"
    ],
    "default": "Автовыбор · YouTube",
    "interrupt_exist_connections": true
@@ -22,7 +23,8 @@
     "00002 proxy",
     "00003 proxy",
     "00004 proxy",
-    "00005 proxy"
+    "00005 proxy",
+    "00006 proxy"
    ],
    "url": "https://www.youtube.com/generate_204",
    "interval": "3m",
@@ -60,6 +62,38 @@
   {
    "type": "anytls",
    "tag": "00003 proxy",
+   "server": "177.2.20.245",
+   "server_port": 35754,
+   "password": "f3153267-c42e-44fc-ae94-b625701af006",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.lamer.com",
+    "insecure": true,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "anytls",
+   "tag": "00004 proxy",
+   "server": "177.2.20.245",
+   "server_port": 36779,
+   "password": "47f74d8a-31f4-40fa-bea1-7a4643fd77ca",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.lamer.com",
+    "insecure": true,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "random"
+    }
+   }
+  },
+  {
+   "type": "anytls",
+   "tag": "00005 proxy",
    "server": "ibsdsf.df6h451rh.xin",
    "server_port": 443,
    "password": "2902c46c8493",
@@ -75,7 +109,7 @@
   },
   {
    "type": "anytls",
-   "tag": "00004 proxy",
+   "tag": "00006 proxy",
    "server": "a54ge.df6h451rh.xin",
    "server_port": 443,
    "password": "0324fbc29561",
@@ -87,17 +121,6 @@
      "enabled": true,
      "fingerprint": "chrome"
     }
-   }
-  },
-  {
-   "type": "anytls",
-   "tag": "00005 proxy",
-   "server": "72.249.200.68",
-   "server_port": 8443,
-   "password": "afacef5b14b6e315f63a996d",
-   "tls": {
-    "enabled": true,
-    "server_name": "72.249.200.68"
    }
   }
  ],
