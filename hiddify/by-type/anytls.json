@@ -13,7 +13,8 @@
     "00006 proxy",
     "00007 proxy",
     "00008 proxy",
-    "00009 proxy"
+    "00009 proxy",
+    "00010 proxy"
    ],
    "default": "Автовыбор · YouTube",
    "interrupt_exist_connections": true
@@ -30,7 +31,8 @@
     "00006 proxy",
     "00007 proxy",
     "00008 proxy",
-    "00009 proxy"
+    "00009 proxy",
+    "00010 proxy"
    ],
    "url": "https://www.youtube.com/generate_204",
    "interval": "3m",
@@ -87,13 +89,23 @@
    "server_port": 443,
    "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
    "tls": {
+    "enabled": true
+   }
+  },
+  {
+   "type": "anytls",
+   "tag": "00006 proxy",
+   "server": "us014.fjolskylduoryggisverndar.com",
+   "server_port": 443,
+   "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
+   "tls": {
     "enabled": true,
     "insecure": true
    }
   },
   {
    "type": "anytls",
-   "tag": "00006 proxy",
+   "tag": "00007 proxy",
    "server": "72.249.200.68",
    "server_port": 8443,
    "password": "afacef5b14b6e315f63a996d",
@@ -103,7 +115,7 @@
   },
   {
    "type": "anytls",
-   "tag": "00007 proxy",
+   "tag": "00008 proxy",
    "server": "72.249.200.68",
    "server_port": 8443,
    "password": "afacef5b14b6e315f63a996d",
@@ -114,7 +126,7 @@
   },
   {
    "type": "anytls",
-   "tag": "00008 proxy",
+   "tag": "00009 proxy",
    "server": "ip5.934618.xyz",
    "server_port": 45550,
    "password": "dongtaiwang.com",
@@ -124,7 +136,7 @@
   },
   {
    "type": "anytls",
-   "tag": "00009 proxy",
+   "tag": "00010 proxy",
    "server": "ip5.934618.xyz",
    "server_port": 45550,
    "password": "dongtaiwang.com",
