@@ -7,16 +7,7 @@
     "Автовыбор · YouTube",
     "00001 proxy",
     "00002 proxy",
-    "00003 proxy",
-    "00004 proxy",
-    "00005 proxy",
-    "00006 proxy",
-    "00007 proxy",
-    "00008 proxy",
-    "00009 proxy",
-    "00010 proxy",
-    "00011 proxy",
-    "00012 proxy"
+    "00003 proxy"
    ],
    "default": "Автовыбор · YouTube",
    "interrupt_exist_connections": true
@@ -27,16 +18,7 @@
    "outbounds": [
     "00001 proxy",
     "00002 proxy",
-    "00003 proxy",
-    "00004 proxy",
-    "00005 proxy",
-    "00006 proxy",
-    "00007 proxy",
-    "00008 proxy",
-    "00009 proxy",
-    "00010 proxy",
-    "00011 proxy",
-    "00012 proxy"
+    "00003 proxy"
    ],
    "url": "https://www.youtube.com/generate_204",
    "interval": "3m",
@@ -46,254 +28,52 @@
   {
    "type": "vless",
    "tag": "00001 proxy",
-   "server": "p2tun1.greewebservices.ir",
-   "server_port": 2053,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
+   "server": "62.60.144.67",
+   "server_port": 8443,
+   "uuid": "d53edebe-179f-45a6-bab2-36938ce45d1c",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.aparat.com",
+    "server_name": "www.goo.gl",
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     },
     "reality": {
      "enabled": true,
-     "public_key": "ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo",
-     "short_id": "fac9ca37589c58de"
+     "public_key": "ujnCf0OEReUM2rNDi0EgJekzZOaN8T02Ui23DqlxFk4",
+     "short_id": "5272f89692ec1646"
     }
    }
   },
   {
    "type": "vless",
    "tag": "00002 proxy",
-   "server": "p2tun0.greewebservices.ir",
-   "server_port": 2053,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
+   "server": "213.177.178.58",
+   "server_port": 443,
+   "uuid": "119695a4-0dc7-4eea-95bf-3b05f42c309b",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "www.aparat.com",
+    "server_name": "play.google.com",
     "utls": {
      "enabled": true,
-     "fingerprint": "ios"
+     "fingerprint": "chrome"
     },
     "reality": {
      "enabled": true,
-     "public_key": "ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo",
-     "short_id": "fac9ca37589c58de"
+     "public_key": "TpHIcEI0rW1NtJfe7B0PMmRWe6st_NwO1e-gTrYhCGY",
+     "short_id": "4d7299d8b5d22c"
     }
    }
   },
   {
-   "type": "vless",
+   "type": "shadowsocks",
    "tag": "00003 proxy",
-   "server": "p2tun4.greewebservices.ir",
-   "server_port": 2053,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.aparat.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo",
-     "short_id": "fac9ca37589c58de"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00004 proxy",
-   "server": "p2tun2.greewebservices.ir",
-   "server_port": 2053,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.aparat.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo",
-     "short_id": "fac9ca37589c58de"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00005 proxy",
-   "server": "areal3.greewebservices.ir",
-   "server_port": 4445,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "amp-api-edge.apps.apple.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-     "short_id": "e3085d4fc679ba12"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00006 proxy",
-   "server": "areal1.greewebservices.ir",
-   "server_port": 2425,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "play.googleapis.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o",
-     "short_id": "9b60d3"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00007 proxy",
-   "server": "areal2.greewebservices.ir",
-   "server_port": 3435,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "play.googleapis.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o",
-     "short_id": "e3085d4fc679ba12"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00008 proxy",
-   "server": "109.122.249.117",
-   "server_port": 4059,
-   "uuid": "5610fd08-e16b-4ef2-899c-6399b4c3db00",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.nvidia.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "epURgfE1_eEZA7NfrZByiMygPoOkwTUwiyLtfctbp20",
-     "short_id": "0b7ed187"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00009 proxy",
-   "server": "areal4.greewebservices.ir",
-   "server_port": 5455,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "play.googleapis.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "nOBPd5aR2G7qpuUbUE2QuLSWGcZu2hzaomJDlMqgi3g",
-     "short_id": "e3085d4fc679ba12"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00010 proxy",
-   "server": "p2real33.greewebservices.ir",
-   "server_port": 1330,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "play.googleapis.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-     "short_id": "9b60d3"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00011 proxy",
-   "server": "p2tun5.greewebservices.ir",
-   "server_port": 2086,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.aparat.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo",
-     "short_id": "fac9ca37589c58de"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "00012 proxy",
-   "server": "areal6.greewebservices.ir",
-   "server_port": 6465,
-   "uuid": "ecf027e7-32c3-4f86-8c09-8db9a4380d54",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "play.googleapis.com",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "28Tvzbpj_mQ0Qeiie7xMAOUKdc6-a4GlvPy7y_Ww_WM",
-     "short_id": "e3085d4fc679ba12"
-    }
-   }
+   "server": "82.38.31.217",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ"
   }
  ],
  "endpoints": [],
