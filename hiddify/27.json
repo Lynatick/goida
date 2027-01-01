@@ -34,83 +34,160 @@
    "interrupt_exist_connections": true
   },
   {
-   "type": "vmess",
+   "type": "vless",
    "tag": "00001 proxy",
-   "server": "94.183.154.230",
-   "server_port": 2053,
-   "uuid": "49aacdc8-5ae0-4cfd-94f2-924d7c330377",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00002 proxy",
-   "server": "94.183.154.249",
-   "server_port": 2054,
-   "uuid": "49aacdc8-5ae0-4cfd-94f2-924d7c330377",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00003 proxy",
-   "server": "dc.goharirad.sbs",
-   "server_port": 55315,
-   "method": "2022-blake3-aes-256-gcm",
-   "password": "2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa+4=:Gfx2zDIyGokbQ0CyRz3xW3fQd4q08LfmYhcmCR83YRM="
-  },
-  {
-   "type": "vmess",
-   "tag": "00004 proxy",
-   "server": "dl-us.6at.ir",
-   "server_port": 2053,
-   "uuid": "49aacdc8-5ae0-4cfd-94f2-924d7c330377",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "vmess",
-   "tag": "00005 proxy",
-   "server": "94.183.154.250",
-   "server_port": 2054,
-   "uuid": "49aacdc8-5ae0-4cfd-94f2-924d7c330377",
-   "security": "auto",
-   "alter_id": 0,
-   "authenticated_length": true,
-   "packet_encoding": "xudp"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "00006 proxy",
-   "server": "18.192.58.30",
+   "server": "germany.emergency-service.org",
    "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
+   "uuid": "5703f479-729b-4d74-b2de-180d24d5b73c",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "germany.emergency-service.org",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "germany.emergency-service.org"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00002 proxy",
+   "server": "dl6.cacatoo.ir",
+   "server_port": 443,
+   "uuid": "f911cfc2-32e6-4f34-87b6-31e3d4165d42",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "dl6.cacatoo.ir",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00003 proxy",
+   "server": "fn.emergency-service.org",
+   "server_port": 443,
+   "uuid": "5703f479-729b-4d74-b2de-180d24d5b73c",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "fn.emergency-service.org",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "fn.emergency-service.org"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00004 proxy",
+   "server": "germany2.emergency-service.org",
+   "server_port": 443,
+   "uuid": "5703f479-729b-4d74-b2de-180d24d5b73c",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "germany2.emergency-service.org",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "germany2.emergency-service.org"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00005 proxy",
+   "server": "france.emergency-service.org",
+   "server_port": 8443,
+   "uuid": "5703f479-729b-4d74-b2de-180d24d5b73c",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "france.emergency-service.org",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "france.emergency-service.org"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "00006 proxy",
+   "server": "panel.sfri.bot.cd",
+   "server_port": 2083,
+   "uuid": "82415a14-c517-49de-93cf-9352358aa903",
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "panel.sfri.bot.cd",
+    "insecure": false,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/wss"
+   }
   },
   {
    "type": "vless",
    "tag": "00007 proxy",
-   "server": "vh-pan-14.kingmna.com",
-   "server_port": 31014,
-   "uuid": "a4b3ebb6-1bc4-452b-a30b-c3815dccf9ec",
+   "server": "hcr4h2j9.zibayeman.com",
+   "server_port": 8443,
+   "uuid": "9f6edf41-a9ba-4f7a-bf37-33bd13cec1bf",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "aws.amazon.com",
+    "server_name": "hcr4h2j9.zibayeman.com",
+    "insecure": false,
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ",
-     "short_id": "b6195160d1118229"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "hcr4h2j9.zibayeman.com"
     }
    }
   }
